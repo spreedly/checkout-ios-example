@@ -51,6 +51,8 @@ targets:
         product: SpreedlyBraintree
       - package: checkout-ios-package
         product: SpreedlyClickToPay
+      - package: checkout-ios-package
+        product: SpreedlyApplePay
       - package: stripe-ios-spm
         product: StripePayments
       - package: forter-ios
@@ -86,6 +88,8 @@ targets:
         product: SpreedlyBraintree
       - package: checkout-ios-package
         product: SpreedlyClickToPay
+      - package: checkout-ios-package
+        product: SpreedlyApplePay
       - package: stripe-ios-spm
         product: StripePayments
       - package: forter-ios
